@@ -1,0 +1,4 @@
+order_id,product_code,region,quantity,unit_price,rejection_reason,product_name,category,_merge
+O1009,P104,West,-5,100,Invalid quantity,,,
+O1012,P102,East,16,15,Conflicting order ID,,,
+O1012,P104,West,5,100,Conflicting order ID,,,

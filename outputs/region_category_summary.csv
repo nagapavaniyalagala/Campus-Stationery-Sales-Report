@@ -1,0 +1,8 @@
+region,category,total_quantity,total_revenue,total_orders
+East,Writing,25,250,2
+North,Stationery,10,500,1
+North,Writing,43,860,2
+South,Stationery,14,700,1
+South,Writing,50,750,2
+Unknown,Stationery,12,600,1
+West,Office Supplies,8,800,1

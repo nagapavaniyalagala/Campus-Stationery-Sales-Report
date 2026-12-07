@@ -1,0 +1,45 @@
+
+CAMPUS STATIONERY SALES REPORT
+================================
+
+DATA PROFILE
+------------
+Input records: 14
+Exact duplicates removed: 1
+Conflicting order IDs: 2
+Accepted orders: 10
+Rejected records: 3
+
+SALES ANALYSIS
+--------------
+Total observed revenue: Rs. 4460
+Highest revenue category: Writing
+Category revenue: Rs. 1860
+
+DATA QUALITY FINDINGS
+---------------------
+1. 1 record(s) had missing region information.
+   These were retained under Unknown region.
+
+2. 3 records were rejected or removed.
+   Refer to rejected_orders.csv for rejection reasons.
+
+3. Conflicting order IDs were rejected completely
+   to avoid incorrect sales calculations.
+
+CONCLUSION
+----------
+The Writing category generated the highest
+observed revenue of Rs. 1860.
+
+Missing region information limits accurate
+regional sales comparisons.
+
+This report describes observed sales only.
+It does not estimate future demand.
+
+RECONCILIATION
+--------------
+Detail revenue: Rs. 4460
+Summary revenue: Rs. 4460
+Revenue reconciled: True

@@ -1,0 +1,7 @@
+Metric,Value
+Input Rows,14
+Exact Duplicates,1
+Missing Regions,1
+Invalid Quantity Candidates,1
+Repeated Order ID Rows,4
+Conflicting Order IDs,2
